@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://deidib1wfjhaa"
+path="res://.godot/imported/Ocean Waves Sounds, Pt. 84 - Relaxing Music - Topic (128k).mp3-d32220804a7f3e3c6df30076f001178d.mp3str"
+
+[deps]
+
+source_file="res://addons/Ocean Waves Sounds, Pt. 84 - Relaxing Music - Topic (128k).mp3"
+dest_files=["res://.godot/imported/Ocean Waves Sounds, Pt. 84 - Relaxing Music - Topic (128k).mp3-d32220804a7f3e3c6df30076f001178d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
